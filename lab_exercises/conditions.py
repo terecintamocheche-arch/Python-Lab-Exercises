@@ -8,3 +8,6 @@ elif number < 0:
     print("The number is negative")
 else:
     print("The number is zero")
+
+
+# This program checks whether a number is positive, negative or zero.
